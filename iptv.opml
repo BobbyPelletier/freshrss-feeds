@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>IPTV</title>
+  </head>
+  <body>
+    <outline type="rss" text="Advanced Television" title="Advanced Television" xmlUrl="https://www.advanced-television.com/feed/" htmlUrl="https://www.advanced-television.com/"/>
+    <outline type="rss" text="Broadband TV News" title="Broadband TV News" xmlUrl="https://www.broadbandtvnews.com/feed/" htmlUrl="https://www.broadbandtvnews.com/"/>
+    <outline type="rss" text="TV Technology" title="TV Technology" xmlUrl="https://www.tvtechnology.com/feeds.xml" htmlUrl="https://www.tvtechnology.com/"/>
+    <outline type="rss" text="TVBEurope" title="TVBEurope" xmlUrl="https://www.tvbeurope.com/feed" htmlUrl="https://www.tvbeurope.com/"/>
+    <outline type="rss" text="Light Reading" title="Light Reading" xmlUrl="https://www.lightreading.com/rss.xml" htmlUrl="https://www.lightreading.com/"/>
+    <outline type="rss" text="Cord Cutters News" title="Cord Cutters News" xmlUrl="https://cordcuttersnews.com/feed/" htmlUrl="https://cordcuttersnews.com/"/>
+  </body>
+</opml>

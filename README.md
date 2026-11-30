@@ -8,7 +8,8 @@ the next time it refreshes the category.
 |---|---|---|
 | `pro-av.opml` | Pro AV | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/pro-av.opml |
 | `digital-signage.opml` | Digital Signage | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/digital-signage.opml |
-| `all-feeds.opml` | (both, nested) | For a one-time import, not dynamic use |
+| `iptv.opml` | IPTV | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/iptv.opml |
+| `all-feeds.opml` | (all, nested) | For a one-time import, not dynamic use |
 
 ## Using a file as a dynamic OPML
 
