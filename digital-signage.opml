@@ -8,6 +8,7 @@
     <outline type="rss" text="invidis" title="invidis" xmlUrl="https://invidis.com/feed/" htmlUrl="https://invidis.com/"/>
     <outline type="rss" text="DailyDOOH" title="DailyDOOH" xmlUrl="https://www.dailydooh.com/feed/" htmlUrl="https://www.dailydooh.com/"/>
     <outline type="rss" text="Xibo Blog" title="Xibo Blog" xmlUrl="https://xibosignage.com/feed" htmlUrl="https://xibosignage.com/blog"/>
-    <outline type="rss" text="Signagelive" title="Signagelive" xmlUrl="https://www.signagelive.com/feed/" htmlUrl="https://www.signagelive.com/"/>
+    <outline type="rss" text="Kiosk Marketplace" title="Kiosk Marketplace" xmlUrl="https://www.kioskmarketplace.com/rss/" htmlUrl="https://www.kioskmarketplace.com/"/>
+    <outline type="rss" text="Billboard Insider" title="Billboard Insider" xmlUrl="https://billboardinsider.com/feed/" htmlUrl="https://billboardinsider.com/"/>
   </body>
 </opml>

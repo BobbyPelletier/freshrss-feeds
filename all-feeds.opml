@@ -13,13 +13,16 @@
       <outline type="rss" text="Installation" title="Installation" xmlUrl="https://www.installation-international.com/feed" htmlUrl="https://www.installation-international.com/"/>
       <outline type="rss" text="CE Pro" title="CE Pro" xmlUrl="https://www.cepro.com/feed/" htmlUrl="https://www.cepro.com/"/>
       <outline type="rss" text="Display Daily" title="Display Daily" xmlUrl="https://displaydaily.com/feed/" htmlUrl="https://displaydaily.com/"/>
+      <outline type="rss" text="AVNation" title="AVNation" xmlUrl="https://www.avnation.tv/feed/" htmlUrl="https://www.avnation.tv/"/>
+      <outline type="rss" text="LEDinside" title="LEDinside" xmlUrl="https://www.ledinside.com/rss.xml" htmlUrl="https://www.ledinside.com/"/>
     </outline>
     <outline text="Digital Signage" title="Digital Signage">
       <outline type="rss" text="Digital Signage Today" title="Digital Signage Today" xmlUrl="https://www.digitalsignagetoday.com/rss/news/" htmlUrl="https://www.digitalsignagetoday.com/"/>
       <outline type="rss" text="invidis" title="invidis" xmlUrl="https://invidis.com/feed/" htmlUrl="https://invidis.com/"/>
       <outline type="rss" text="DailyDOOH" title="DailyDOOH" xmlUrl="https://www.dailydooh.com/feed/" htmlUrl="https://www.dailydooh.com/"/>
       <outline type="rss" text="Xibo Blog" title="Xibo Blog" xmlUrl="https://xibosignage.com/feed" htmlUrl="https://xibosignage.com/blog"/>
-      <outline type="rss" text="Signagelive" title="Signagelive" xmlUrl="https://www.signagelive.com/feed/" htmlUrl="https://www.signagelive.com/"/>
+      <outline type="rss" text="Kiosk Marketplace" title="Kiosk Marketplace" xmlUrl="https://www.kioskmarketplace.com/rss/" htmlUrl="https://www.kioskmarketplace.com/"/>
+      <outline type="rss" text="Billboard Insider" title="Billboard Insider" xmlUrl="https://billboardinsider.com/feed/" htmlUrl="https://billboardinsider.com/"/>
     </outline>
     <outline text="IPTV" title="IPTV">
       <outline type="rss" text="Advanced Television" title="Advanced Television" xmlUrl="https://www.advanced-television.com/feed/" htmlUrl="https://www.advanced-television.com/"/>

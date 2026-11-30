@@ -11,5 +11,7 @@
     <outline type="rss" text="Installation" title="Installation" xmlUrl="https://www.installation-international.com/feed" htmlUrl="https://www.installation-international.com/"/>
     <outline type="rss" text="CE Pro" title="CE Pro" xmlUrl="https://www.cepro.com/feed/" htmlUrl="https://www.cepro.com/"/>
     <outline type="rss" text="Display Daily" title="Display Daily" xmlUrl="https://displaydaily.com/feed/" htmlUrl="https://displaydaily.com/"/>
+    <outline type="rss" text="AVNation" title="AVNation" xmlUrl="https://www.avnation.tv/feed/" htmlUrl="https://www.avnation.tv/"/>
+    <outline type="rss" text="LEDinside" title="LEDinside" xmlUrl="https://www.ledinside.com/rss.xml" htmlUrl="https://www.ledinside.com/"/>
   </body>
 </opml>
