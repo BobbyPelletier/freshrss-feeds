@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AV in Healthcare</title>
+  </head>
+  <body>
+    <outline type="rss" text="Commercial Integrator: Healthcare" title="Commercial Integrator: Healthcare" xmlUrl="https://www.commercialintegrator.com/topic/healthcare/feed/" htmlUrl="https://www.commercialintegrator.com/topic/healthcare/"/>
+    <outline type="rss" text="rAVe [PUBS]: Healthcare" title="rAVe [PUBS]: Healthcare" xmlUrl="https://www.ravepubs.com/tag/healthcare/feed/" htmlUrl="https://www.ravepubs.com/tag/healthcare/"/>
+    <outline type="rss" text="HealthTech Magazine" title="HealthTech Magazine" xmlUrl="https://healthtechmagazine.net/rss.xml" htmlUrl="https://healthtechmagazine.net/"/>
+    <outline type="rss" text="HIT Consultant" title="HIT Consultant" xmlUrl="https://hitconsultant.net/feed/" htmlUrl="https://hitconsultant.net/"/>
+    <outline type="rss" text="MedCity News" title="MedCity News" xmlUrl="https://medcitynews.com/feed/" htmlUrl="https://medcitynews.com/"/>
+    <outline type="rss" text="Healthcare Brew" title="Healthcare Brew" xmlUrl="https://www.healthcare-brew.com/feed" htmlUrl="https://www.healthcare-brew.com/"/>
+  </body>
+</opml>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>Pro AV, Digital Signage and IPTV News</title>
+    <title>Pro AV, Digital Signage, IPTV, Healthcare and Education AV News</title>
     <dateCreated>Mon, 30 Nov 2026 00:00:00 GMT</dateCreated>
   </head>
   <body>
@@ -28,6 +28,25 @@
       <outline type="rss" text="TVBEurope" title="TVBEurope" xmlUrl="https://www.tvbeurope.com/feed" htmlUrl="https://www.tvbeurope.com/"/>
       <outline type="rss" text="Light Reading" title="Light Reading" xmlUrl="https://www.lightreading.com/rss.xml" htmlUrl="https://www.lightreading.com/"/>
       <outline type="rss" text="Cord Cutters News" title="Cord Cutters News" xmlUrl="https://cordcuttersnews.com/feed/" htmlUrl="https://cordcuttersnews.com/"/>
+    </outline>
+    <outline text="AV in Healthcare" title="AV in Healthcare">
+      <outline type="rss" text="Commercial Integrator: Healthcare" title="Commercial Integrator: Healthcare" xmlUrl="https://www.commercialintegrator.com/topic/healthcare/feed/" htmlUrl="https://www.commercialintegrator.com/topic/healthcare/"/>
+      <outline type="rss" text="rAVe [PUBS]: Healthcare" title="rAVe [PUBS]: Healthcare" xmlUrl="https://www.ravepubs.com/tag/healthcare/feed/" htmlUrl="https://www.ravepubs.com/tag/healthcare/"/>
+      <outline type="rss" text="HealthTech Magazine" title="HealthTech Magazine" xmlUrl="https://healthtechmagazine.net/rss.xml" htmlUrl="https://healthtechmagazine.net/"/>
+      <outline type="rss" text="HIT Consultant" title="HIT Consultant" xmlUrl="https://hitconsultant.net/feed/" htmlUrl="https://hitconsultant.net/"/>
+      <outline type="rss" text="MedCity News" title="MedCity News" xmlUrl="https://medcitynews.com/feed/" htmlUrl="https://medcitynews.com/"/>
+      <outline type="rss" text="Healthcare Brew" title="Healthcare Brew" xmlUrl="https://www.healthcare-brew.com/feed" htmlUrl="https://www.healthcare-brew.com/"/>
+    </outline>
+    <outline text="AV in Education" title="AV in Education">
+      <outline type="rss" text="Commercial Integrator: Education" title="Commercial Integrator: Education" xmlUrl="https://www.commercialintegrator.com/topic/education/feed/" htmlUrl="https://www.commercialintegrator.com/topic/education/"/>
+      <outline type="rss" text="AV Network: Education" title="AV Network: Education" xmlUrl="https://www.avnetwork.com/feeds/tag/education" htmlUrl="https://www.avnetwork.com/"/>
+      <outline type="rss" text="Tech &amp; Learning" title="Tech &amp; Learning" xmlUrl="https://www.techlearning.com/feeds.xml" htmlUrl="https://www.techlearning.com/"/>
+      <outline type="rss" text="EdTech Magazine: K-12" title="EdTech Magazine: K-12" xmlUrl="https://edtechmagazine.com/k12/rss.xml" htmlUrl="https://edtechmagazine.com/k12/"/>
+      <outline type="rss" text="EdTech Magazine: Higher Ed" title="EdTech Magazine: Higher Ed" xmlUrl="https://edtechmagazine.com/higher/rss.xml" htmlUrl="https://edtechmagazine.com/higher/"/>
+      <outline type="rss" text="Campus Technology" title="Campus Technology" xmlUrl="https://campustechnology.com/rss-feeds/news.aspx" htmlUrl="https://campustechnology.com/"/>
+      <outline type="rss" text="THE Journal" title="THE Journal" xmlUrl="https://thejournal.com/rss-feeds/news.aspx" htmlUrl="https://thejournal.com/"/>
+      <outline type="rss" text="eSchool News" title="eSchool News" xmlUrl="https://www.eschoolnews.com/feed/" htmlUrl="https://www.eschoolnews.com/"/>
+      <outline type="rss" text="eCampus News" title="eCampus News" xmlUrl="https://www.ecampusnews.com/feed/" htmlUrl="https://www.ecampusnews.com/"/>
     </outline>
   </body>
 </opml>

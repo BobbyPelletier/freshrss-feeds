@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AV in Education</title>
+  </head>
+  <body>
+    <outline type="rss" text="Commercial Integrator: Education" title="Commercial Integrator: Education" xmlUrl="https://www.commercialintegrator.com/topic/education/feed/" htmlUrl="https://www.commercialintegrator.com/topic/education/"/>
+    <outline type="rss" text="AV Network: Education" title="AV Network: Education" xmlUrl="https://www.avnetwork.com/feeds/tag/education" htmlUrl="https://www.avnetwork.com/"/>
+    <outline type="rss" text="Tech &amp; Learning" title="Tech &amp; Learning" xmlUrl="https://www.techlearning.com/feeds.xml" htmlUrl="https://www.techlearning.com/"/>
+    <outline type="rss" text="EdTech Magazine: K-12" title="EdTech Magazine: K-12" xmlUrl="https://edtechmagazine.com/k12/rss.xml" htmlUrl="https://edtechmagazine.com/k12/"/>
+    <outline type="rss" text="EdTech Magazine: Higher Ed" title="EdTech Magazine: Higher Ed" xmlUrl="https://edtechmagazine.com/higher/rss.xml" htmlUrl="https://edtechmagazine.com/higher/"/>
+    <outline type="rss" text="Campus Technology" title="Campus Technology" xmlUrl="https://campustechnology.com/rss-feeds/news.aspx" htmlUrl="https://campustechnology.com/"/>
+    <outline type="rss" text="THE Journal" title="THE Journal" xmlUrl="https://thejournal.com/rss-feeds/news.aspx" htmlUrl="https://thejournal.com/"/>
+    <outline type="rss" text="eSchool News" title="eSchool News" xmlUrl="https://www.eschoolnews.com/feed/" htmlUrl="https://www.eschoolnews.com/"/>
+    <outline type="rss" text="eCampus News" title="eCampus News" xmlUrl="https://www.ecampusnews.com/feed/" htmlUrl="https://www.ecampusnews.com/"/>
+  </body>
+</opml>
