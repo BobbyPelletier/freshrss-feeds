@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Pro AV and Digital Signage News</title>
+    <dateCreated>Mon, 30 Nov 2026 00:00:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Pro AV" title="Pro AV">
+      <outline type="rss" text="AV Network" title="AV Network" xmlUrl="https://www.avnetwork.com/feeds.xml" htmlUrl="https://www.avnetwork.com/"/>
+      <outline type="rss" text="rAVe [PUBS]" title="rAVe [PUBS]" xmlUrl="https://www.ravepubs.com/feed/" htmlUrl="https://www.ravepubs.com/"/>
+      <outline type="rss" text="Commercial Integrator" title="Commercial Integrator" xmlUrl="https://www.commercialintegrator.com/feed/" htmlUrl="https://www.commercialintegrator.com/"/>
+      <outline type="rss" text="AV Magazine" title="AV Magazine" xmlUrl="https://www.avinteractive.com/feed/" htmlUrl="https://www.avinteractive.com/"/>
+      <outline type="rss" text="Installation" title="Installation" xmlUrl="https://www.installation-international.com/feed" htmlUrl="https://www.installation-international.com/"/>
+      <outline type="rss" text="CE Pro" title="CE Pro" xmlUrl="https://www.cepro.com/feed/" htmlUrl="https://www.cepro.com/"/>
+      <outline type="rss" text="Display Daily" title="Display Daily" xmlUrl="https://displaydaily.com/feed/" htmlUrl="https://displaydaily.com/"/>
+    </outline>
+    <outline text="Digital Signage" title="Digital Signage">
+      <outline type="rss" text="Digital Signage Today" title="Digital Signage Today" xmlUrl="https://www.digitalsignagetoday.com/rss/news/" htmlUrl="https://www.digitalsignagetoday.com/"/>
+      <outline type="rss" text="invidis" title="invidis" xmlUrl="https://invidis.com/feed/" htmlUrl="https://invidis.com/"/>
+      <outline type="rss" text="DailyDOOH" title="DailyDOOH" xmlUrl="https://www.dailydooh.com/feed/" htmlUrl="https://www.dailydooh.com/"/>
+      <outline type="rss" text="Xibo Blog" title="Xibo Blog" xmlUrl="https://xibosignage.com/feed" htmlUrl="https://xibosignage.com/blog"/>
+      <outline type="rss" text="Signagelive" title="Signagelive" xmlUrl="https://www.signagelive.com/feed/" htmlUrl="https://www.signagelive.com/"/>
+    </outline>
+  </body>
+</opml>

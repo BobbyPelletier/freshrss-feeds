@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Pro AV</title>
+  </head>
+  <body>
+    <outline type="rss" text="AV Network" title="AV Network" xmlUrl="https://www.avnetwork.com/feeds.xml" htmlUrl="https://www.avnetwork.com/"/>
+    <outline type="rss" text="rAVe [PUBS]" title="rAVe [PUBS]" xmlUrl="https://www.ravepubs.com/feed/" htmlUrl="https://www.ravepubs.com/"/>
+    <outline type="rss" text="Commercial Integrator" title="Commercial Integrator" xmlUrl="https://www.commercialintegrator.com/feed/" htmlUrl="https://www.commercialintegrator.com/"/>
+    <outline type="rss" text="AV Magazine" title="AV Magazine" xmlUrl="https://www.avinteractive.com/feed/" htmlUrl="https://www.avinteractive.com/"/>
+    <outline type="rss" text="Installation" title="Installation" xmlUrl="https://www.installation-international.com/feed" htmlUrl="https://www.installation-international.com/"/>
+    <outline type="rss" text="CE Pro" title="CE Pro" xmlUrl="https://www.cepro.com/feed/" htmlUrl="https://www.cepro.com/"/>
+    <outline type="rss" text="Display Daily" title="Display Daily" xmlUrl="https://displaydaily.com/feed/" htmlUrl="https://displaydaily.com/"/>
+  </body>
+</opml>

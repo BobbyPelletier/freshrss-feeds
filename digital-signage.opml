@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Digital Signage</title>
+  </head>
+  <body>
+    <outline type="rss" text="Digital Signage Today" title="Digital Signage Today" xmlUrl="https://www.digitalsignagetoday.com/rss/news/" htmlUrl="https://www.digitalsignagetoday.com/"/>
+    <outline type="rss" text="invidis" title="invidis" xmlUrl="https://invidis.com/feed/" htmlUrl="https://invidis.com/"/>
+    <outline type="rss" text="DailyDOOH" title="DailyDOOH" xmlUrl="https://www.dailydooh.com/feed/" htmlUrl="https://www.dailydooh.com/"/>
+    <outline type="rss" text="Xibo Blog" title="Xibo Blog" xmlUrl="https://xibosignage.com/feed" htmlUrl="https://xibosignage.com/blog"/>
+    <outline type="rss" text="Signagelive" title="Signagelive" xmlUrl="https://www.signagelive.com/feed/" htmlUrl="https://www.signagelive.com/"/>
+  </body>
+</opml>
