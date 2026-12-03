@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Android TV / AOSP</title>
+  </head>
+  <body>
+    <outline type="rss" text="AFTVnews" title="AFTVnews" xmlUrl="https://www.aftvnews.com/feed/" htmlUrl="https://www.aftvnews.com/"/>
+    <outline type="rss" text="Android TV Guide" title="Android TV Guide" xmlUrl="https://www.androidtv-guide.com/feed/" htmlUrl="https://www.androidtv-guide.com/"/>
+    <outline type="rss" text="9to5Google: Android TV" title="9to5Google: Android TV" xmlUrl="https://9to5google.com/tag/android-tv/feed/" htmlUrl="https://9to5google.com/tag/android-tv/"/>
+    <outline type="rss" text="Android Authority: Android TV" title="Android Authority: Android TV" xmlUrl="https://www.androidauthority.com/tag/android-tv/feed/" htmlUrl="https://www.androidauthority.com/tag/android-tv/"/>
+    <outline type="rss" text="9to5Google" title="9to5Google" xmlUrl="https://9to5google.com/feed/" htmlUrl="https://9to5google.com/"/>
+    <outline type="rss" text="Android Police" title="Android Police" xmlUrl="https://www.androidpolice.com/feed/" htmlUrl="https://www.androidpolice.com/"/>
+    <outline type="rss" text="Android Authority" title="Android Authority" xmlUrl="https://www.androidauthority.com/feed/" htmlUrl="https://www.androidauthority.com/"/>
+    <outline type="rss" text="Android Central" title="Android Central" xmlUrl="https://feeds.feedburner.com/androidcentral" htmlUrl="https://www.androidcentral.com/"/>
+    <outline type="rss" text="Android Headlines" title="Android Headlines" xmlUrl="https://www.androidheadlines.com/feed/" htmlUrl="https://www.androidheadlines.com/"/>
+    <outline type="rss" text="XDA Developers" title="XDA Developers" xmlUrl="https://www.xda-developers.com/feed/" htmlUrl="https://www.xda-developers.com/"/>
+    <outline type="rss" text="Android Developers Blog" title="Android Developers Blog" xmlUrl="https://android-developers.googleblog.com/feeds/posts/default" htmlUrl="https://android-developers.googleblog.com/"/>
+    <outline type="rss" text="Android Studio Blog" title="Android Studio Blog" xmlUrl="https://androidstudio.googleblog.com/feeds/posts/default" htmlUrl="https://androidstudio.googleblog.com/"/>
+    <outline type="rss" text="Android Authority: AOSP" title="Android Authority: AOSP" xmlUrl="https://www.androidauthority.com/tag/aosp/feed/" htmlUrl="https://www.androidauthority.com/tag/aosp/"/>
+    <outline type="rss" text="Google Open Source Blog" title="Google Open Source Blog" xmlUrl="https://opensource.googleblog.com/feeds/posts/default" htmlUrl="https://opensource.googleblog.com/"/>
+    <outline type="rss" text="Google: Android Blog" title="Google: Android Blog" xmlUrl="https://blog.google/products/android/rss/" htmlUrl="https://blog.google/products/android/"/>
+  </body>
+</opml>

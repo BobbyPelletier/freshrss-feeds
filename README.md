@@ -11,6 +11,8 @@ the next time it refreshes the category.
 | `iptv.opml` | IPTV | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/iptv.opml |
 | `healthcare-av.opml` | AV in Healthcare | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/healthcare-av.opml |
 | `education-av.opml` | AV in Education | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/education-av.opml |
+| `cybersecurity.opml` | Cyber Security | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/cybersecurity.opml |
+| `android-tv.opml` | Android TV / AOSP | https://raw.githubusercontent.com/BobbyPelletier/freshrss-feeds/main/android-tv.opml |
 | `all-feeds.opml` | (all, nested) | For a one-time import, not dynamic use |
 
 ## Using a file as a dynamic OPML

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>Pro AV, Digital Signage, IPTV, Healthcare and Education AV News</title>
-    <dateCreated>Mon, 30 Nov 2026 00:00:00 GMT</dateCreated>
+    <title>Pro AV, Digital Signage, IPTV, Healthcare, Education, Cyber Security and Android TV News</title>
+    <dateCreated>Thu, 03 Dec 2026 00:00:00 GMT</dateCreated>
   </head>
   <body>
     <outline text="Pro AV" title="Pro AV">
@@ -50,6 +50,46 @@
       <outline type="rss" text="THE Journal" title="THE Journal" xmlUrl="https://thejournal.com/rss-feeds/news.aspx" htmlUrl="https://thejournal.com/"/>
       <outline type="rss" text="eSchool News" title="eSchool News" xmlUrl="https://www.eschoolnews.com/feed/" htmlUrl="https://www.eschoolnews.com/"/>
       <outline type="rss" text="eCampus News" title="eCampus News" xmlUrl="https://www.ecampusnews.com/feed/" htmlUrl="https://www.ecampusnews.com/"/>
+    </outline>
+    <outline text="Cyber Security" title="Cyber Security">
+      <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com/"/>
+      <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/" htmlUrl="https://www.bleepingcomputer.com/"/>
+      <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com/"/>
+      <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="https://www.darkreading.com/rss.xml" htmlUrl="https://www.darkreading.com/"/>
+      <outline type="rss" text="SecurityWeek" title="SecurityWeek" xmlUrl="https://www.securityweek.com/feed/" htmlUrl="https://www.securityweek.com/"/>
+      <outline type="rss" text="The Record" title="The Record" xmlUrl="https://therecord.media/feed" htmlUrl="https://therecord.media/"/>
+      <outline type="rss" text="CyberScoop" title="CyberScoop" xmlUrl="https://cyberscoop.com/feed/" htmlUrl="https://cyberscoop.com/"/>
+      <outline type="rss" text="The Register: Security" title="The Register: Security" xmlUrl="https://www.theregister.com/security/headlines.atom" htmlUrl="https://www.theregister.com/security/"/>
+      <outline type="rss" text="Risky Business News" title="Risky Business News" xmlUrl="https://risky.biz/feeds/risky-business-news/" htmlUrl="https://risky.biz/"/>
+      <outline type="rss" text="Graham Cluley" title="Graham Cluley" xmlUrl="https://grahamcluley.com/feed/" htmlUrl="https://grahamcluley.com/"/>
+      <outline type="rss" text="Help Net Security" title="Help Net Security" xmlUrl="https://www.helpnetsecurity.com/feed/" htmlUrl="https://www.helpnetsecurity.com/"/>
+      <outline type="rss" text="Schneier on Security" title="Schneier on Security" xmlUrl="https://www.schneier.com/feed/atom/" htmlUrl="https://www.schneier.com/"/>
+      <outline type="rss" text="CISA Cybersecurity Advisories" title="CISA Cybersecurity Advisories" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml" htmlUrl="https://www.cisa.gov/news-events/cybersecurity-advisories"/>
+      <outline type="rss" text="Cisco Talos" title="Cisco Talos" xmlUrl="https://blog.talosintelligence.com/rss/" htmlUrl="https://blog.talosintelligence.com/"/>
+      <outline type="rss" text="Microsoft Security Blog" title="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/security/blog/feed/" htmlUrl="https://www.microsoft.com/security/blog/"/>
+      <outline type="rss" text="Unit 42" title="Unit 42" xmlUrl="https://unit42.paloaltonetworks.com/feed/" htmlUrl="https://unit42.paloaltonetworks.com/"/>
+      <outline type="rss" text="Google Project Zero" title="Google Project Zero" xmlUrl="https://googleprojectzero.blogspot.com/feeds/posts/default" htmlUrl="https://googleprojectzero.blogspot.com/"/>
+      <outline type="rss" text="WeLiveSecurity (ESET)" title="WeLiveSecurity (ESET)" xmlUrl="https://feeds.feedburner.com/eset/blog" htmlUrl="https://www.welivesecurity.com/"/>
+      <outline type="rss" text="Cloudflare Security Blog" title="Cloudflare Security Blog" xmlUrl="https://blog.cloudflare.com/tag/security/rss/" htmlUrl="https://blog.cloudflare.com/tag/security/"/>
+      <outline type="rss" text="SANS Internet Storm Center" title="SANS Internet Storm Center" xmlUrl="https://isc.sans.edu/rssfeed.xml" htmlUrl="https://isc.sans.edu/"/>
+      <outline type="rss" text="The DFIR Report" title="The DFIR Report" xmlUrl="https://thedfirreport.com/feed/" htmlUrl="https://thedfirreport.com/"/>
+    </outline>
+    <outline text="Android TV / AOSP" title="Android TV / AOSP">
+      <outline type="rss" text="AFTVnews" title="AFTVnews" xmlUrl="https://www.aftvnews.com/feed/" htmlUrl="https://www.aftvnews.com/"/>
+      <outline type="rss" text="Android TV Guide" title="Android TV Guide" xmlUrl="https://www.androidtv-guide.com/feed/" htmlUrl="https://www.androidtv-guide.com/"/>
+      <outline type="rss" text="9to5Google: Android TV" title="9to5Google: Android TV" xmlUrl="https://9to5google.com/tag/android-tv/feed/" htmlUrl="https://9to5google.com/tag/android-tv/"/>
+      <outline type="rss" text="Android Authority: Android TV" title="Android Authority: Android TV" xmlUrl="https://www.androidauthority.com/tag/android-tv/feed/" htmlUrl="https://www.androidauthority.com/tag/android-tv/"/>
+      <outline type="rss" text="9to5Google" title="9to5Google" xmlUrl="https://9to5google.com/feed/" htmlUrl="https://9to5google.com/"/>
+      <outline type="rss" text="Android Police" title="Android Police" xmlUrl="https://www.androidpolice.com/feed/" htmlUrl="https://www.androidpolice.com/"/>
+      <outline type="rss" text="Android Authority" title="Android Authority" xmlUrl="https://www.androidauthority.com/feed/" htmlUrl="https://www.androidauthority.com/"/>
+      <outline type="rss" text="Android Central" title="Android Central" xmlUrl="https://feeds.feedburner.com/androidcentral" htmlUrl="https://www.androidcentral.com/"/>
+      <outline type="rss" text="Android Headlines" title="Android Headlines" xmlUrl="https://www.androidheadlines.com/feed/" htmlUrl="https://www.androidheadlines.com/"/>
+      <outline type="rss" text="XDA Developers" title="XDA Developers" xmlUrl="https://www.xda-developers.com/feed/" htmlUrl="https://www.xda-developers.com/"/>
+      <outline type="rss" text="Android Developers Blog" title="Android Developers Blog" xmlUrl="https://android-developers.googleblog.com/feeds/posts/default" htmlUrl="https://android-developers.googleblog.com/"/>
+      <outline type="rss" text="Android Studio Blog" title="Android Studio Blog" xmlUrl="https://androidstudio.googleblog.com/feeds/posts/default" htmlUrl="https://androidstudio.googleblog.com/"/>
+      <outline type="rss" text="Android Authority: AOSP" title="Android Authority: AOSP" xmlUrl="https://www.androidauthority.com/tag/aosp/feed/" htmlUrl="https://www.androidauthority.com/tag/aosp/"/>
+      <outline type="rss" text="Google Open Source Blog" title="Google Open Source Blog" xmlUrl="https://opensource.googleblog.com/feeds/posts/default" htmlUrl="https://opensource.googleblog.com/"/>
+      <outline type="rss" text="Google: Android Blog" title="Google: Android Blog" xmlUrl="https://blog.google/products/android/rss/" htmlUrl="https://blog.google/products/android/"/>
     </outline>
   </body>
 </opml>
