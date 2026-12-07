@@ -10,5 +10,8 @@
     <outline type="rss" text="TVBEurope" title="TVBEurope" xmlUrl="https://www.tvbeurope.com/feed" htmlUrl="https://www.tvbeurope.com/"/>
     <outline type="rss" text="Light Reading" title="Light Reading" xmlUrl="https://www.lightreading.com/rss.xml" htmlUrl="https://www.lightreading.com/"/>
     <outline type="rss" text="Cord Cutters News" title="Cord Cutters News" xmlUrl="https://cordcuttersnews.com/feed/" htmlUrl="https://cordcuttersnews.com/"/>
+    <outline type="rss" text="Broadband TV News: Amino" title="Broadband TV News: Amino" xmlUrl="https://www.broadbandtvnews.com/tag/amino/feed/" htmlUrl="https://www.broadbandtvnews.com/tag/amino/"/>
+    <outline type="rss" text="TVBEurope: Amino" title="TVBEurope: Amino" xmlUrl="https://www.tvbeurope.com/tag/amino/feed/" htmlUrl="https://www.tvbeurope.com/tag/amino/"/>
+    <outline type="rss" text="Digital TV News: Amino" title="Digital TV News: Amino" xmlUrl="https://www.digitaltvnews.net/?s=amino&amp;feed=rss2" htmlUrl="https://www.digitaltvnews.net/?s=amino"/>
   </body>
 </opml>

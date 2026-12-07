@@ -13,5 +13,7 @@
     <outline type="rss" text="Display Daily" title="Display Daily" xmlUrl="https://displaydaily.com/feed/" htmlUrl="https://displaydaily.com/"/>
     <outline type="rss" text="AVNation" title="AVNation" xmlUrl="https://www.avnation.tv/feed/" htmlUrl="https://www.avnation.tv/"/>
     <outline type="rss" text="LEDinside" title="LEDinside" xmlUrl="https://www.ledinside.com/rss.xml" htmlUrl="https://www.ledinside.com/"/>
+    <outline type="rss" text="rAVe [PUBS]: Amino" title="rAVe [PUBS]: Amino" xmlUrl="https://www.ravepubs.com/tag/amino/feed/" htmlUrl="https://www.ravepubs.com/tag/amino/"/>
+    <outline type="rss" text="Essential Install: Amino" title="Essential Install: Amino" xmlUrl="https://essentialinstall.com/tag/amino/feed/" htmlUrl="https://essentialinstall.com/tag/amino/"/>
   </body>
 </opml>

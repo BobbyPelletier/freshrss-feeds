@@ -10,5 +10,7 @@
     <outline type="rss" text="Xibo Blog" title="Xibo Blog" xmlUrl="https://xibosignage.com/feed" htmlUrl="https://xibosignage.com/blog"/>
     <outline type="rss" text="Kiosk Marketplace" title="Kiosk Marketplace" xmlUrl="https://www.kioskmarketplace.com/rss/" htmlUrl="https://www.kioskmarketplace.com/"/>
     <outline type="rss" text="Billboard Insider" title="Billboard Insider" xmlUrl="https://billboardinsider.com/feed/" htmlUrl="https://billboardinsider.com/"/>
+    <outline type="rss" text="invidis: Amino" title="invidis: Amino" xmlUrl="https://invidis.com/?s=Amino&amp;feed=rss2" htmlUrl="https://invidis.com/?s=Amino"/>
+    <outline type="rss" text="Google News: Amino Digital Signage" title="Google News: Amino Digital Signage" xmlUrl="https://news.google.com/rss/search?q=%22Amino%22+%22digital+signage%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://news.google.com/search?q=%22Amino%22%20%22digital%20signage%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en"/>
   </body>
 </opml>
