@@ -10,5 +10,9 @@
     <outline type="rss" text="HIT Consultant" title="HIT Consultant" xmlUrl="https://hitconsultant.net/feed/" htmlUrl="https://hitconsultant.net/"/>
     <outline type="rss" text="MedCity News" title="MedCity News" xmlUrl="https://medcitynews.com/feed/" htmlUrl="https://medcitynews.com/"/>
     <outline type="rss" text="Healthcare Brew" title="Healthcare Brew" xmlUrl="https://www.healthcare-brew.com/feed" htmlUrl="https://www.healthcare-brew.com/"/>
+    <outline type="rss" text="Google News: MyChart Bedside TV" title="Google News: MyChart Bedside TV" xmlUrl="https://news.google.com/rss/search?q=%22MyChart+Bedside+TV%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://news.google.com/search?q=%22MyChart+Bedside+TV%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en"/>
+    <outline type="rss" text="HIT Consultant: MyChart Bedside" title="HIT Consultant: MyChart Bedside" xmlUrl="https://hitconsultant.net/?s=MyChart+Bedside&amp;feed=rss2" htmlUrl="https://hitconsultant.net/?s=MyChart+Bedside"/>
+    <outline type="rss" text="Healthcare IT Today: MyChart Bedside" title="Healthcare IT Today: MyChart Bedside" xmlUrl="https://healthcareittoday.com/?s=MyChart+Bedside&amp;feed=rss2" htmlUrl="https://healthcareittoday.com/?s=MyChart+Bedside"/>
+    <outline type="rss" text="Oneview Healthcare" title="Oneview Healthcare" xmlUrl="https://oneviewhealthcare.com/feed/" htmlUrl="https://www.oneviewhealthcare.com/"/>
   </body>
 </opml>
